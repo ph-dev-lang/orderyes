@@ -1,0 +1,65 @@
+/**
+ * OrderYes checkout styles.
+ */
+
+#orderyes-whatsapp-fields {
+    padding: 22px;
+    margin: 24px 0;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+#orderyes-whatsapp-fields h3 {
+    margin: 0 0 10px;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+#orderyes-whatsapp-fields .orderyes-checkout-description {
+    margin-bottom: 18px;
+    color: #646970;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#orderyes-whatsapp-fields .form-row {
+    margin-bottom: 16px;
+}
+
+#orderyes-whatsapp-fields label {
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+#orderyes-whatsapp-fields input[type="tel"] {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+#orderyes-whatsapp-fields input[type="checkbox"] {
+    margin-right: 7px;
+}
+
+#orderyes-whatsapp-fields .orderyes-checkout-privacy {
+    margin: 8px 0 0;
+    color: #646970;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+
+    #orderyes-whatsapp-fields {
+        padding: 16px;
+        margin: 18px 0;
+    }
+
+    #orderyes-whatsapp-fields h3 {
+        font-size: 17px;
+    }
+}
